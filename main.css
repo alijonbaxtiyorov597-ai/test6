@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f7f8fa;
+    color:#222;
+}
+
+header{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:#666;
+    margin-left:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.badge{
+    display:inline-block;
+    background:#b6ff5a;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.1;
+}
+
+.hero p{
+    color:#777;
+    max-width:500px;
+    margin:20px auto;
+}
+
+.hero button{
+    background:#b6ff5a;
+    border:none;
+    padding:14px 28px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.features{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    background:#eef2f5;
+    border-radius:30px;
+    padding:50px;
+}
+
+.features h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    min-height:220px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.large{
+    grid-column:span 2;
+}
+
+.number{
+    display:inline-block;
+    background:#b6ff5a;
+    padding:4px 10px;
+    border-radius:6px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.card h3{
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.6;
+}
+
+.chart{
+    height:150px;
+    background:linear-gradient(
+        135deg,
+        #dbeafe,
+        #f5f7fa
+    );
+    border-radius:12px;
+    margin-top:15px;
+}
+
+.small-btn{
+    margin-top:20px;
+    background:#b6ff5a;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+@media (max-width:768px){
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .features{
+        padding:25px;
+    }
+
+    .features h2{
+        font-size:28px;
+    }
+
+    .large{
+        grid-column:span 1;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+}
